@@ -2,8 +2,8 @@ Follow the links on this page to learn about **ACDB**.
 
 * Overview
 * Starting **ACDB**
-* Using the Control Script Editor
-* Using the Checklist Script Editor
+* Using the Control Data Editor
+* Using the Checklist Data Editor
 * The Main Menu
 * List Control Buttons
 * Building the Scripts
