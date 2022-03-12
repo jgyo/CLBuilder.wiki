@@ -41,7 +41,7 @@ Your list, however, will probably look different. Depending on whether you have 
 
 Below the "Voice" field are two slider controls to set the "Voice Rate" (or speed) of the voice and the "Voice Volume."
 
-And then finally, there is a list box where checklists can be added, removed, and manipulated with the [list control buttons](List-Control-Buttons) at the bottom of the list box. Each added list will look like this:
+And then finally, there is a list box where checklists can be added, removed, and manipulated with the [list control buttons](List-Control-Buttons) at the bottom of the list box. Each added checklist will look like this:
 
 ![Snag_d8df330](https://user-images.githubusercontent.com/2886615/158023671-e34ccf80-d71f-46fb-9108-0ec8d9b8ae37.png)
 
