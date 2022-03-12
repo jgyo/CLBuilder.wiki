@@ -1,7 +1,7 @@
 Follow the links on this page to learn about **ACDB**.
 
 * Overview
-* Starting **ACDB*
+* Starting **ACDB**
 * Using the Control Script Editor
 * Using the Checklist Script Editor
 * The Main Menu
