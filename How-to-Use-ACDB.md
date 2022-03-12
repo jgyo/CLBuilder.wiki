@@ -4,7 +4,7 @@ Follow the links on this page to learn about **ACDB**.
 * [Starting **ACDB**](Starting-ACDB)
 * [Using the Control Data Editor](Using-the-Control-Data-Editor)
 * [Using the Checklist Data Editor](Using-the-Checklist-Data-Editor)
-* [The Main Menu](The-Main-Window]
+* [The Main Menu](The-Main-Window)
 * List Control Buttons
 * Building the Scripts
 * Saving the Data
