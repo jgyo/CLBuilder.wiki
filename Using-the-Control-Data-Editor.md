@@ -1,4 +1,4 @@
-The control data editor is the first window that opens when **ACDB* starts. When the program first starts it will look like this:
+The control data editor is the first window that opens when **ACDB** starts. When the program first starts it will look like this:
 
 ![Snag_d6276ae](https://user-images.githubusercontent.com/2886615/158021905-91f3778b-d380-4d1b-a639-d24774420b85.png)
 
