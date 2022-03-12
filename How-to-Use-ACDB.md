@@ -1,6 +1,6 @@
 Follow the links on this page to learn about **ACDB**.
 
-* Overview
+* [Overview](Overview)
 * Starting **ACDB**
 * Using the Control Data Editor
 * Using the Checklist Data Editor
