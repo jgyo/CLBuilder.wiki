@@ -45,6 +45,6 @@ And then finally, there is a list box where checklists can be added, removed, an
 
 ![Snag_d8df330](https://user-images.githubusercontent.com/2886615/158023671-e34ccf80-d71f-46fb-9108-0ec8d9b8ae37.png)
 
-Within these controls, you can specify a checklist "Name" (a short name to identify the checklist) and a "Title" (possibly the same as "Name," but usually a little longer). An example of "Name" and "Title" might be "preflight" and "preflight inspection."
+Within these controls, you can specify a checklist "Name" (a short name to identify the checklist) and a "Title" (possibly the same as "Name," but usually a little longer). An example of "Name" and "Title" might be "preflight" and "preflight inspection." These are the same as the "Name" and "Title" fields in the [Checklist Data Editor](Using-the-Checklist-Data-Editor).
 
 At the bottom right of the checklist, control is an "Open" button. If clicked, that button will open a [Checklist Data Editor](Checklist-Data-Editor) where you can enter additional information about that checklist.
