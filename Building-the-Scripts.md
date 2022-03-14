@@ -11,7 +11,7 @@ When the build command runs, **ACDB** will perform the following actions:
 
 ![Snag_10119564](https://user-images.githubusercontent.com/2886615/158042997-522e8380-e766-4b0c-b6eb-7e23f20f3511.png)
 
-**ACDB** *attempts* to determine if valid data has been entered into the fields that are necessary to perform these steps and disables the build option if it detects a problem. These items are checked for valid data:
+**ACDB** *attempts* to determine if valid data has been entered into the fields that are necessary to perform these steps and disables the build option if it detects a problem. These items are checked for validity:
 
 1. The "Folder" field must point to an existing folder on your computer.
 1. The "ICAO" field must contain characters that can be in a directory name.
