@@ -15,4 +15,4 @@ When the build command runs, **ACDB** will perform the following actions:
 
 1. The "Folder" field must point to an existing folder on your computer.
 1. The "ICAO" field must contain characters that can be in a directory name.
-1. The name field in each checklist must have valid characters for a filename.
+1. The "Name" field in each checklist must have valid characters for a filename.
