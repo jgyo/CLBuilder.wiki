@@ -11,3 +11,4 @@ Follow the links on this page to learn about **ACDB**.
 * [Opening Data that Was Previously Saved](Opening-Data-that-Was-Previously-Saved)
 * [Starting a New Database](Starting-a-New-Database)
 * [Lost Data Warning](Lost-Data-Warning)
+* [Configuring AAO to Execute Scripts](Configuring-AAO-to-Execute-Scripts)
